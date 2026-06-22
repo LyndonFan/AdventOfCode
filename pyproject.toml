@@ -13,6 +13,7 @@ dependencies = [
     "python-dotenv>=1.0.0,<2",
     "requests>=2.31.0,<3",
     "ipython>=8.18.1,<9",
+    "pillow>=12.1.1",
 ]
 
 [dependency-groups]
